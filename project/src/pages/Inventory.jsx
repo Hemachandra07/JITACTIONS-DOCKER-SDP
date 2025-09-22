@@ -97,7 +97,7 @@ const Inventory = () => {
     
     try {
       if (editingProduct) {
-        // Update product via API
+       
         const response = await apiService.updateProduct(editingProduct.id, formData);
         
         // Update local state
