@@ -70,7 +70,7 @@ function App() {
               element={<TaskManagement />}
             />
             
-            {/* STAFF ONLY ROUTES */}
+            {/* STAFF ONLY  */}
             <Route 
               path="/stock" 
               element={<Stock />}
